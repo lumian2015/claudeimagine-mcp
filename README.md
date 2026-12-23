@@ -1,4 +1,6 @@
 # Claude Imagine — MCP Server & Claude Code Plugin
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lumian2015-claudeimagine-mcp-d2544f26/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lumian2015-claudeimagine-mcp-d2544f26)
+
 
 English | [한국어 (클로드 이미지 생성 MCP)](./README.ko.md) | [日本語 (Claude 画像生成 MCP)](./README.ja.md) | [Español (Generador de imágenes para Claude)](./README.es.md) | [Português (Claude Gerar Imagens)](./README.pt.md)
 
